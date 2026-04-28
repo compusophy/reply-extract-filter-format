@@ -1,0 +1,6 @@
+{
+  "name": "Farcaster ENS Extractor",
+  "description": "Fetch Farcaster cast replies via Neynar API and extract .eth ENS addresses into a downloadable CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
